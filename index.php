@@ -68,7 +68,7 @@ if (!$rows) {
     $table->head = [get_string('activity', 'report_deadlines'), get_string('due', 'report_deadlines'),
         get_string('students', 'report_deadlines'), get_string('submitted', 'report_deadlines'),
         get_string('missing', 'report_deadlines'), ''];
-    $table->attributes['class'] = 'generaltable report_deadlines';
+    $table->attributes['class'] = 'table generaltable report_deadlines';
     foreach ($rows as $r) {
         $cmurl = new moodle_url('/mod/assign/view.php', ['id' => $r->cmid]);
         $gradeurl = new moodle_url('/mod/assign/view.php', ['id' => $r->cmid, 'action' => 'grading']);

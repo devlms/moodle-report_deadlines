@@ -18,6 +18,7 @@ namespace report_deadlines;
 
 use report_deadlines\local\deadlines;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\report_deadlines\local\deadlines::class)]
 /**
  * Tests for the upcoming deadlines data.
  *
